@@ -1,0 +1,15 @@
+{
+  "appId": "com.flappybird.arabic",
+  "appName": "الطائر الطائر",
+  "webDir": "src",
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 1500,
+      "backgroundColor": "#1a1a2e"
+    },
+    "StatusBar": {
+      "style": "DARK",
+      "overlaysWebView": true
+    }
+  }
+}
